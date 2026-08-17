@@ -41,15 +41,12 @@ Year with most releases	2020
 # 📈 Visualizations
 
 Charts built with Matplotlib & Seaborn as part of the EDA stage:
-<img width="513" height="516" alt="image" src="https://github.com/user-attachments/assets/b019b341-faab-4780-b3d2-27bb27829129" />
-
-Genre Distribution
-
+1. Genre Distribution
+2. <img width="513" height="516" alt="image" src="https://github.com/user-attachments/assets/b019b341-faab-4780-b3d2-27bb27829129" />
 Drama is the most frequent genre by a clear margin, followed by Comedy and Action.
+2. Vote Average Distribution
+<img width="716" height="470" alt="image" src="https://github.com/user-attachments/assets/76dab220-ec26-4c5b-bf73-89e4f8bf93e3" />
 
-Show Image
-
-Vote Average Distribution
 
 Movies categorized by quartile-based rating bins: not_popular, below_avg, average, popular.
 
