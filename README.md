@@ -42,27 +42,20 @@ Year with most releases	2020
 
 Charts built with Matplotlib & Seaborn as part of the EDA stage:
 1. Genre Distribution
-2. <img width="513" height="516" alt="image" src="https://github.com/user-attachments/assets/b019b341-faab-4780-b3d2-27bb27829129" />
+ <img width="513" height="516" alt="image" src="https://github.com/user-attachments/assets/b019b341-faab-4780-b3d2-27bb27829129" />
 Drama is the most frequent genre by a clear margin, followed by Comedy and Action.
-2. Vote Average Distribution
+
+2.  Vote Average Distribution
 <img width="716" height="470" alt="image" src="https://github.com/user-attachments/assets/76dab220-ec26-4c5b-bf73-89e4f8bf93e3" />
-
-
 Movies categorized by quartile-based rating bins: not_popular, below_avg, average, popular.
 
-Show Image
-
-Highest vs. Lowest Popularity
-
+3. Highest vs. Lowest Popularity
+4. <img width="644" height="653" alt="image" src="https://github.com/user-attachments/assets/495dc0c0-18c4-48de-9260-d35dbec7babf" />
 Comparing the most and least popular titles in the dataset.
 
-Show Image
-
-Release Year Distribution
-
+5. Release Year Distribution
+<img width="570" height="438" alt="image" src="https://github.com/user-attachments/assets/a6a67d94-c5f3-45aa-a78a-b69b05860d7a" />
 2020 stands out as the year with the highest number of releases in the dataset.
-
-Show Image
 
 # 🛠️ Tech Stack & Skills Demonstrated
 
